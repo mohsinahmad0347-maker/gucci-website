@@ -1,0 +1,658 @@
+@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+.section1{
+    background-image: url(./images/back3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    width: 99vw;
+    height: 110vh;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    width:99vw;
+    height: 12vh;
+    padding: 10px;
+    border-radius: 20px;
+    background-color:#A06E3D ;
+
+    
+   
+}
+.bar{
+   gap: 30px;
+    margin-top: 15px;
+     font-family:"Bungee", sans-serif; 
+    
+}
+
+
+
+
+
+.section2{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+
+}
+.name{
+    font-family: "Uncial Antiqua", system-ui;
+    font-size: 32px;
+    color: antiquewhite;
+
+}
+h1{
+    font-size: 70px;
+}
+.logo:hover{
+    transition: 2s ease;
+    transform: rotate(360deg);
+    
+
+}
+.y{
+    display: flex;
+    justify-content: start;
+}
+#h{
+    margin-top: 15px;
+   font-size: 28px;
+   color: antiquewhite;
+    font-family:"Uncial Antiqua", system-ui ;
+
+}
+
+.btn1{
+text-decoration: none;
+border: none;
+background-color:#A06E3D ;
+font-family:"Bungee", sans-serif ;
+color: aliceblue;
+padding: 6px;
+text-transform: uppercase;
+}
+.btn1:hover{
+    scale: 1.1;
+    border: solid 1px;
+    border-radius: 5px;
+    background-color: beige;
+    box-shadow: 15px 15px 30px;
+    transition: 0.5s;
+    color: #A06E3D;
+
+}
+.btn>a{
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: 30px;
+}
+a{
+    text-decoration: none;
+    color: antiquewhite;
+}
+a:hover{
+    color: #A06E3D;
+}
+.para{
+    font-family: "Kaushan Script", cursive;
+}
+.section3{
+    background-image: url(./images/backgro1.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 99vw;
+    height: 140vh;
+    background-attachment: fixed;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.above{
+    color: rgb(241, 185, 113);
+   text-align: center;
+    font-family: "Uncial Antiqua", system-ui;
+    line-height: 2.4;
+    font-size: 50px;
+
+}
+.features{
+    color:antiquewhite ;
+   
+   
+    font-family: "Kaushan Script", cursive;
+    font-size: 28px;
+}
+.box1{
+    background-image: url(./images/back4.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    width: 99vw;
+    height: 170vh;
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 16px;
+    padding-top: 15px;
+   
+}
+.image{
+    border: 1px solid;
+    border-radius: 15px;
+    width: 22vw;
+    height: 70vh;
+    display: flex;
+    margin: 10px;
+    margin-left:15px ;
+    flex-wrap: wrap;
+   /* From https://css.glass */
+background: rgba(255, 255, 255, 0.14);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(18.9px);
+-webkit-backdrop-filter: blur(18.9px);
+border: 1px solid rgba(255, 255, 255, 0.3);}
+.image:hover{
+    box-shadow: 15px 15px 33px black;
+    scale: 0.9;
+    transition: 1s;
+}
+.photo1{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/cloth1.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.price{
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    background-color:rgb(198, 153, 94) ;
+    font-family:"Kaushan Script", cursive ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center ;
+    width: 22vw;
+    height: 23vh;
+}
+.photo2{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/cloth2.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo3{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/cloth3.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo4{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/cloth4.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo5{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/shoes1.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo6{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/shoes2.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo7{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/shoes3.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo8{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/shoes4.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+
+.btn2{
+    border: 1px solid;
+    border-radius: 40px;
+    background-color: antiquewhite;
+    color: black;
+    padding: 5px;
+    line-height: 1.5;
+}
+.shop{
+    color: black;
+    font-family: cursive;
+}
+.btn2:hover{
+    background-color: #f4a85b;
+    color: aliceblue;
+    box-shadow: 15px 15px 30px;
+    scale: 1.1;
+    transition: 0.5s;
+}
+.btn2:active{
+    background-color: brown;
+    color: aliceblue;
+}
+.box2{
+    background-image: url(./images/per8\ copy.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    width: 99vw;
+    height: 170vh;
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 16px;
+    padding-top: 15px;
+}
+.price1{
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    background-color:rgb(42, 89, 54) ;
+    font-family:"Kaushan Script", cursive ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center ;
+    width: 22vw;
+    height: 23vh;
+}
+.price1>b{
+    color: antiquewhite;
+}
+.photo11{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/per1.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo22{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/per2.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo33{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/per3.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo44{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/per4.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo55{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/per5.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo66{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/per6.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo77{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/per7.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo88{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/per8.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+
+.box3{
+    background-image: url(./images/watchback.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    width: 99vw;
+    height: 170vh;
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 16px;
+    padding-top: 15px;
+}
+.price11{
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    background-color:rgb(132, 34, 7) ;
+    font-family:"Kaushan Script", cursive ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center ;
+    width: 22vw;
+    height: 23vh;
+}
+.price1>b{
+    color: antiquewhite;
+}
+.photo111{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/watch1.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo222{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/watch2.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo333{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/watch3.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo444{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/watch4.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo555{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/bag1.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo666{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/bag2.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo777{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/bag3.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.photo888{
+    border-top-left-radius:15px ;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    width:22vw ;
+    height: 45vh;
+    background-image: url(./images/bag4.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 10px;
+}
+.price11>b{
+    color: antiquewhite;
+
+}
+.contact{
+    background-image: url(./images/back2.jpg);
+    width: 99vw;
+    height: 97vh;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con{
+    font-family: "Uncial Antiqua", system-ui;
+    color: rgb(6, 48, 6);
+    font-size: 40px;
+    text-transform: capitalize;
+}
+.form{
+    padding: 11px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.14);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(18.9px);
+-webkit-backdrop-filter: blur(18.9px);
+border: 1px solid rgba(255, 255, 255, 0.3);
+margin-top: 20px;
+width: 50vw;
+height: 57vh;
+text-transform:capitalize;
+font-size: 20px;
+ font-family:"Kaushan Script", cursive ;
+ color: rgb(6, 48, 6); 
+}
+input{
+    line-height: 1.7;
+    width: 30vw;
+    border-radius: 40px;
+}
+.sub{
+    width: 14vw;
+    background-color: rgb(248, 206, 152);
+    color: rgb(6, 48, 6); 
+     font-family: "Kaushan Script", cursive;
+}
+.sub:hover{
+    background-color: rgb(6, 48, 6); 
+    color:rgb(248, 206, 152);
+    box-shadow: 15px 15px 30px black;
+    transition: 0.5s;
+    scale: 1.1;
+
+   
+}
+.footer{
+    background-image: linear-gradient(to top, #c79081 0%, #dfa579 100%);
+    border-top: 1px wavy;
+    width: 99vw;
+    height: 60vh;
+    color: rgb(6, 48, 6); 
+    text-transform: capitalize;
+    text-decoration: none;
+    padding: 13px;
+
+}
+.footer>h1{
+    font-family:  "Uncial Antiqua", system-ui;
+    font-size: 35px;
+  
+}
+.fot{
+    text-align: center;
+    text-decoration: none;
+    font-family:"Kaushan Script", cursive;
+    line-height: 1.7;
+    
+}
+.fot>a{
+    text-decoration: none;
+    gap: 50px;
+    color:  rgb(6, 48, 6); 
+    margin-left: 40px;
+}
+.fot>a:hover{
+    color: brown;
+    text-shadow: 15px 15px 30px black;
+     text-decoration: overline;
+    scale: 1.1;
+    transition: 0.5s;
+   
+}
+.fot>p{
+    line-height: 3;
+}
+
+
+
+
