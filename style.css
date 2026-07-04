@@ -52,7 +52,11 @@
     font-family:"Michroma", sans-serif;
     font-size: 32px;
     color: antiquewhite;
-
+    margin-left: 10px;
+}
+.name:hover{
+    scale: 1.05;
+transition: 1s;
 }
 h1{
     font-size: 70px;
@@ -182,6 +186,7 @@ border: 1px solid rgba(255, 255, 255, 0.3);}
     background-size: cover;
     margin-bottom: 10px;
 }
+
 .price{
     border-top-left-radius: 40px;
     border-top-right-radius: 40px;
@@ -283,10 +288,10 @@ border: 1px solid rgba(255, 255, 255, 0.3);}
 
 .btn2{
     border: 1px solid;
-    border-radius: 40px;
+    border-radius: 15px;
     background-color: antiquewhite;
     color: black;
-    padding: 5px;
+    padding: 7px;
     line-height: 1.5;
 }
 .shop{
@@ -294,11 +299,19 @@ border: 1px solid rgba(255, 255, 255, 0.3);}
     font-family: cursive;
 }
 .btn2:hover{
-    background-color: #f4a85b;
+    background-color: #f09131;
     color: aliceblue;
     box-shadow: 15px 15px 30px;
     scale: 1.1;
     transition: 0.5s;
+}
+.btn2>a{
+    font-family:"Michroma", sans-serif ;
+    font-weight: bolder;
+}
+.btn2>a:hover{
+    color: antiquewhite;
+
 }
 .btn2:active{
     background-color: brown;
