@@ -57,6 +57,11 @@
 .name:hover{
     scale: 1.05;
 transition: 1s;
+background: #7B4F1F;
+background: repeating-radial-gradient(ellipse farthest-corner at top left, #7B4F1F 0%, #FFC895 85%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+
 }
 h1{
     font-size: 70px;
@@ -663,8 +668,9 @@ input{
     color: brown;
     text-shadow: 15px 15px 30px black;
      text-decoration: overline;
+     font-family:"Michroma", sans-serif ;
     scale: 1.1;
-    transition: 0.5s;
+    transition: 1s ease-out;
    
 }
 .fot>p{
