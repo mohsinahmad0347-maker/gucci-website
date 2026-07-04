@@ -190,6 +190,25 @@ border: 1px solid rgba(255, 255, 255, 0.3);}
     background-position: center;
     background-size: cover;
     margin-bottom: 10px;
+    
+    
+}
+.ribbon {
+  position: absolute;
+  top: 20px;
+  right: -8px;
+  padding: 6.5px 22px;
+  border-radius: 4px 0 0 4px;
+  background: linear-gradient(#F70505 0%, #8F0808 100%);
+  color: #FFFFFF;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.15);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+.ribbon:hover{
+    scale: 1.07;
+    transition: 0.5s;
 }
 
 .price{
@@ -230,6 +249,25 @@ border: 1px solid rgba(255, 255, 255, 0.3);}
     background-size: cover;
     margin-bottom: 10px;
 }
+.ribbon {
+  position: absolute;
+  top: 20px;
+  right: -8px;
+  padding: 6.5px 22px;
+  border-radius: 4px 0 0 4px;
+  background: linear-gradient(#F70505 0%, #8F0808 100%);
+  color: #FFFFFF;
+  box-shadow: 0 5px 10px rgba(237, 50, 50, 0.15);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+ 
+}
+.ribbon:hover{
+    scale: 1.07;
+    transition: 0.5s;
+}
+
 .photo4{
     border-top-left-radius:15px ;
     border-top-right-radius: 15px;
